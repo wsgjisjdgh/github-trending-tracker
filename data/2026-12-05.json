@@ -1,0 +1,209 @@
+{
+  "all": [
+    {
+      "name": "mattpocock/skills",
+      "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+      "stars_today": 694,
+      "total_stars": 339862,
+      "forks": 28772,
+      "lang": "Shell",
+      "tags": [
+        "AI Agent"
+      ],
+      "cn": "AI Agent 框架/工具，支持自主任务规划和执行"
+    },
+    {
+      "name": "andrewyng/openworker",
+      "desc": "No description",
+      "stars_today": 297,
+      "total_stars": 20566,
+      "forks": 2993,
+      "lang": "Python",
+      "tags": [],
+      "cn": "暂无简介"
+    },
+    {
+      "name": "cursor/plugins",
+      "desc": "Cursor plugin specification and official plugins",
+      "stars_today": 279,
+      "total_stars": 21745,
+      "forks": 2671,
+      "lang": "TypeScript",
+      "tags": [
+        "Vibe Coding"
+      ],
+      "cn": "GitHub 热门项目，详见英文简介"
+    },
+    {
+      "name": "thesysdev/openui",
+      "desc": "The Open Standard for Generative UI",
+      "stars_today": 231,
+      "total_stars": 17516,
+      "forks": 1236,
+      "lang": "TypeScript",
+      "tags": [],
+      "cn": "GitHub 热门项目，详见英文简介"
+    },
+    {
+      "name": "TauricResearch/TradingAgents",
+      "desc": "TradingAgents: Towards Agentic Finance Research",
+      "stars_today": 215,
+      "total_stars": 125340,
+      "forks": 23968,
+      "lang": "TypeScript",
+      "tags": [
+        "AI Agent",
+        "投资交易",
+        "AI for Science"
+      ],
+      "cn": "AI Agent 框架/工具，支持自主任务规划和执行；量化交易工具/策略，可用于自动化投资决策"
+    },
+    {
+      "name": "ChromeDevTools/chrome-devtools-mcp",
+      "desc": "Chrome DevTools for coding agents",
+      "stars_today": 158,
+      "total_stars": 60723,
+      "forks": 4948,
+      "lang": "TypeScript",
+      "tags": [
+        "AI Agent",
+        "Vibe Coding"
+      ],
+      "cn": "AI Agent 框架/工具，支持自主任务规划和执行；AI编程助手，支持代码生成、补全和智能重构"
+    },
+    {
+      "name": "ravindu644/Droidspaces-OSS",
+      "desc": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
+      "stars_today": 135,
+      "total_stars": 3215,
+      "forks": 401,
+      "lang": "Kotlin",
+      "tags": [
+        "AI部署"
+      ],
+      "cn": "GitHub 热门项目，详见英文简介"
+    },
+    {
+      "name": "Infisical/infisical",
+      "desc": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "stars_today": 66,
+      "total_stars": 31525,
+      "forks": 2616,
+      "lang": "TypeScript",
+      "tags": [
+        "AI Agent"
+      ],
+      "cn": "AI Agent 框架/工具，支持自主任务规划和执行"
+    },
+    {
+      "name": "Universidade-Livre/ciencia-da-computacao",
+      "desc": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
+      "stars_today": 59,
+      "total_stars": 21366,
+      "forks": 1768,
+      "lang": "N/A",
+      "tags": [],
+      "cn": "GitHub 热门项目，详见英文简介"
+    },
+    {
+      "name": "bitcoin/bitcoin",
+      "desc": "Bitcoin Core integration/staging tree",
+      "stars_today": 49,
+      "total_stars": 91132,
+      "forks": 39570,
+      "lang": "C++",
+      "tags": [],
+      "cn": "GitHub 热门项目，详见英文简介"
+    },
+    {
+      "name": "BitterSecurity/Decepticon",
+      "desc": "Autonomous Hacking Agent for Red Team",
+      "stars_today": 28,
+      "total_stars": 7349,
+      "forks": 1486,
+      "lang": "Python",
+      "tags": [
+        "AI Agent"
+      ],
+      "cn": "AI Agent 框架/工具，支持自主任务规划和执行"
+    }
+  ],
+  "new": [
+    {
+      "name": "andrewyng/openworker",
+      "desc": "No description",
+      "stars_today": 297,
+      "total_stars": 20566,
+      "forks": 2993,
+      "lang": "Python",
+      "tags": [],
+      "cn": "暂无简介"
+    },
+    {
+      "name": "thesysdev/openui",
+      "desc": "The Open Standard for Generative UI",
+      "stars_today": 231,
+      "total_stars": 17516,
+      "forks": 1236,
+      "lang": "TypeScript",
+      "tags": [],
+      "cn": "GitHub 热门项目，详见英文简介"
+    },
+    {
+      "name": "ravindu644/Droidspaces-OSS",
+      "desc": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
+      "stars_today": 135,
+      "total_stars": 3215,
+      "forks": 401,
+      "lang": "Kotlin",
+      "tags": [
+        "AI部署"
+      ],
+      "cn": "GitHub 热门项目，详见英文简介"
+    },
+    {
+      "name": "Infisical/infisical",
+      "desc": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "stars_today": 66,
+      "total_stars": 31525,
+      "forks": 2616,
+      "lang": "TypeScript",
+      "tags": [
+        "AI Agent"
+      ],
+      "cn": "AI Agent 框架/工具，支持自主任务规划和执行"
+    },
+    {
+      "name": "Universidade-Livre/ciencia-da-computacao",
+      "desc": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
+      "stars_today": 59,
+      "total_stars": 21366,
+      "forks": 1768,
+      "lang": "N/A",
+      "tags": [],
+      "cn": "GitHub 热门项目，详见英文简介"
+    },
+    {
+      "name": "bitcoin/bitcoin",
+      "desc": "Bitcoin Core integration/staging tree",
+      "stars_today": 49,
+      "total_stars": 91132,
+      "forks": 39570,
+      "lang": "C++",
+      "tags": [],
+      "cn": "GitHub 热门项目，详见英文简介"
+    },
+    {
+      "name": "BitterSecurity/Decepticon",
+      "desc": "Autonomous Hacking Agent for Red Team",
+      "stars_today": 28,
+      "total_stars": 7349,
+      "forks": 1486,
+      "lang": "Python",
+      "tags": [
+        "AI Agent"
+      ],
+      "cn": "AI Agent 框架/工具，支持自主任务规划和执行"
+    }
+  ]
+}

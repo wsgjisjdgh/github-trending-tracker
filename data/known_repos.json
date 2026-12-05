@@ -4110,5 +4110,39 @@
     "tags": [
       "AI Agent"
     ]
+  },
+  "andrewyng/openworker": {
+    "first_seen": "2026-12-05T08:40:44.206899",
+    "tags": []
+  },
+  "thesysdev/openui": {
+    "first_seen": "2026-12-05T08:40:44.206912",
+    "tags": []
+  },
+  "ravindu644/Droidspaces-OSS": {
+    "first_seen": "2026-12-05T08:40:44.206914",
+    "tags": [
+      "AI部署"
+    ]
+  },
+  "Infisical/infisical": {
+    "first_seen": "2026-12-05T08:40:44.206918",
+    "tags": [
+      "AI Agent"
+    ]
+  },
+  "Universidade-Livre/ciencia-da-computacao": {
+    "first_seen": "2026-12-05T08:40:44.206920",
+    "tags": []
+  },
+  "bitcoin/bitcoin": {
+    "first_seen": "2026-12-05T08:40:44.206922",
+    "tags": []
+  },
+  "BitterSecurity/Decepticon": {
+    "first_seen": "2026-12-05T08:40:44.206923",
+    "tags": [
+      "AI Agent"
+    ]
   }
 }
