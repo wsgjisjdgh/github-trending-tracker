@@ -4144,5 +4144,23 @@
     "tags": [
       "AI Agent"
     ]
+  },
+  "Niko1221/Strata": {
+    "first_seen": "2026-12-06T08:26:05.216490",
+    "tags": [
+      "AI部署"
+    ]
+  },
+  "ArnasDon/wacrm": {
+    "first_seen": "2026-12-06T08:26:05.216505",
+    "tags": [
+      "AI Infra"
+    ]
+  },
+  "figma/mcp-server-guide": {
+    "first_seen": "2026-12-06T08:26:05.216507",
+    "tags": [
+      "AI Agent"
+    ]
   }
 }
