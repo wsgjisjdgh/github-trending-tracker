@@ -4162,5 +4162,17 @@
     "tags": [
       "AI Agent"
     ]
+  },
+  "RinDig/icm-architect": {
+    "first_seen": "2026-12-07T09:18:13.768601",
+    "tags": [
+      "AI Agent"
+    ]
+  },
+  "jesdga95/basalt": {
+    "first_seen": "2026-12-07T09:18:13.768613",
+    "tags": [
+      "AI部署"
+    ]
   }
 }
