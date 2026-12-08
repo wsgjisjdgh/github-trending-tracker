@@ -4174,5 +4174,40 @@
     "tags": [
       "AI部署"
     ]
+  },
+  "jackwener/OpenCLI": {
+    "first_seen": "2026-12-08T11:31:44.917917",
+    "tags": [
+      "AI Agent",
+      "Vibe Coding"
+    ]
+  },
+  "grafana/loki": {
+    "first_seen": "2026-12-08T11:31:44.917933",
+    "tags": []
+  },
+  "goharbor/harbor": {
+    "first_seen": "2026-12-08T11:31:44.917935",
+    "tags": []
+  },
+  "helm/helm": {
+    "first_seen": "2026-12-08T11:31:44.917937",
+    "tags": [
+      "AI Infra"
+    ]
+  },
+  "prettier/prettier": {
+    "first_seen": "2026-12-08T11:31:44.917938",
+    "tags": []
+  },
+  "fluxcd/flux2": {
+    "first_seen": "2026-12-08T11:31:44.917939",
+    "tags": [
+      "AI Infra"
+    ]
+  },
+  "rancher/rancher": {
+    "first_seen": "2026-12-08T11:31:44.917941",
+    "tags": []
   }
 }
