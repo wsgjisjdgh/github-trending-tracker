@@ -4209,5 +4209,32 @@
   "rancher/rancher": {
     "first_seen": "2026-12-08T11:31:44.917941",
     "tags": []
+  },
+  "hindsightai/hindsight": {
+    "first_seen": "2026-12-09T12:13:33.351393",
+    "tags": [
+      "AI Agent"
+    ]
+  },
+  "PurpleDoubleD/locally-uncensored": {
+    "first_seen": "2026-12-09T12:13:33.351405",
+    "tags": [
+      "AI Agent",
+      "Vibe Coding"
+    ]
+  },
+  "langbot-app/LangBot": {
+    "first_seen": "2026-12-09T12:13:33.351409",
+    "tags": [
+      "AI Agent"
+    ]
+  },
+  "ethanplusai/sellbird": {
+    "first_seen": "2026-12-09T12:13:33.351410",
+    "tags": []
+  },
+  "XiaomingX/ai-money-maker-handbook": {
+    "first_seen": "2026-12-09T12:13:33.351411",
+    "tags": []
   }
 }
