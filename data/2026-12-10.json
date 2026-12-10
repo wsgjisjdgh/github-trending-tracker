@@ -1,0 +1,180 @@
+{
+  "all": [
+    {
+      "name": "hindsightai/hindsight",
+      "desc": "Hindsight: Agent Memory That Learns",
+      "stars_today": 2236,
+      "total_stars": 69262,
+      "forks": 8350,
+      "lang": "Python",
+      "tags": [
+        "AI Agent"
+      ],
+      "cn": "AI Agent 框架/工具，支持自主任务规划和执行"
+    },
+    {
+      "name": "magnitudedev/magnitude",
+      "desc": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "stars_today": 1750,
+      "total_stars": 15887,
+      "forks": 1313,
+      "lang": "Rust",
+      "tags": [
+        "AI部署"
+      ],
+      "cn": "高性能推理引擎，优化模型推理速度和资源占用"
+    },
+    {
+      "name": "XiaomingX/ai-money-maker-handbook",
+      "desc": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version ",
+      "stars_today": 1193,
+      "total_stars": 10663,
+      "forks": 966,
+      "lang": "CSS",
+      "tags": [],
+      "cn": "检索增强生成(RAG)工具，提升LLM知识准确性"
+    },
+    {
+      "name": "PurpleDoubleD/locally-uncensored",
+      "desc": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+      "stars_today": 1094,
+      "total_stars": 6952,
+      "forks": 997,
+      "lang": "TypeScript",
+      "tags": [
+        "AI Agent",
+        "Vibe Coding"
+      ],
+      "cn": "AI Agent 框架/工具，支持自主任务规划和执行；AI编程助手，支持代码生成、补全和智能重构"
+    },
+    {
+      "name": "zed-industries/gpui",
+      "desc": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "stars_today": 918,
+      "total_stars": 4185,
+      "forks": 103,
+      "lang": "Rust",
+      "tags": [],
+      "cn": "开发框架，提供标准化的项目结构和工具链"
+    },
+    {
+      "name": "langbot-app/LangBot",
+      "desc": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.",
+      "stars_today": 845,
+      "total_stars": 21304,
+      "forks": 1992,
+      "lang": "Python",
+      "tags": [
+        "AI Agent"
+      ],
+      "cn": "AI Agent 框架/工具，支持自主任务规划和执行"
+    },
+    {
+      "name": "mksglu/context-mode",
+      "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemin",
+      "stars_today": 438,
+      "total_stars": 35717,
+      "forks": 2448,
+      "lang": "JavaScript",
+      "tags": [
+        "AI Agent",
+        "Vibe Coding"
+      ],
+      "cn": "AI Agent 框架/工具，支持自主任务规划和执行；AI编程助手，支持代码生成、补全和智能重构"
+    },
+    {
+      "name": "NousResearch/hermes-agent",
+      "desc": "The agent that grows with you",
+      "stars_today": 376,
+      "total_stars": 269974,
+      "forks": 61644,
+      "lang": "Python",
+      "tags": [
+        "AI Agent",
+        "AI for Science"
+      ],
+      "cn": "AI Agent 框架/工具，支持自主任务规划和执行；AI研究工具，辅助学术文献检索和知识发现"
+    },
+    {
+      "name": "elastic/elasticsearch",
+      "desc": "Free and Open Source, Distributed, RESTful Search Engine",
+      "stars_today": 233,
+      "total_stars": 79357,
+      "forks": 26192,
+      "lang": "Java",
+      "tags": [
+        "AI Infra"
+      ],
+      "cn": "GitHub 热门项目，详见英文简介"
+    },
+    {
+      "name": "MiniMax-AI/minimax-code",
+      "desc": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+      "stars_today": 200,
+      "total_stars": 2851,
+      "forks": 355,
+      "lang": "TypeScript",
+      "tags": [],
+      "cn": "GitHub 热门项目，详见英文简介"
+    },
+    {
+      "name": "koala73/worldmonitor",
+      "desc": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "stars_today": 104,
+      "total_stars": 92078,
+      "forks": 14418,
+      "lang": "TypeScript",
+      "tags": [
+        "AI Agent",
+        "投资交易"
+      ],
+      "cn": "GitHub 热门项目，详见英文简介"
+    },
+    {
+      "name": "forcedotcom/sf-skills",
+      "desc": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+      "stars_today": 4,
+      "total_stars": 1272,
+      "forks": 426,
+      "lang": "Python",
+      "tags": [
+        "AI Agent"
+      ],
+      "cn": "AI Agent 框架/工具，支持自主任务规划和执行"
+    }
+  ],
+  "new": [
+    {
+      "name": "zed-industries/gpui",
+      "desc": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "stars_today": 918,
+      "total_stars": 4185,
+      "forks": 103,
+      "lang": "Rust",
+      "tags": [],
+      "cn": "开发框架，提供标准化的项目结构和工具链"
+    },
+    {
+      "name": "MiniMax-AI/minimax-code",
+      "desc": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+      "stars_today": 200,
+      "total_stars": 2851,
+      "forks": 355,
+      "lang": "TypeScript",
+      "tags": [],
+      "cn": "GitHub 热门项目，详见英文简介"
+    },
+    {
+      "name": "forcedotcom/sf-skills",
+      "desc": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+      "stars_today": 4,
+      "total_stars": 1272,
+      "forks": 426,
+      "lang": "Python",
+      "tags": [
+        "AI Agent"
+      ],
+      "cn": "AI Agent 框架/工具，支持自主任务规划和执行"
+    }
+  ]
+}

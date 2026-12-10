@@ -4236,5 +4236,19 @@
   "XiaomingX/ai-money-maker-handbook": {
     "first_seen": "2026-12-09T12:13:33.351411",
     "tags": []
+  },
+  "zed-industries/gpui": {
+    "first_seen": "2026-12-10T14:57:47.370118",
+    "tags": []
+  },
+  "MiniMax-AI/minimax-code": {
+    "first_seen": "2026-12-10T14:57:47.370132",
+    "tags": []
+  },
+  "forcedotcom/sf-skills": {
+    "first_seen": "2026-12-10T14:57:47.370134",
+    "tags": [
+      "AI Agent"
+    ]
   }
 }
