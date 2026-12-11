@@ -1,0 +1,226 @@
+{
+  "all": [
+    {
+      "name": "langbot-app/LangBot",
+      "desc": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatG",
+      "stars_today": 1555,
+      "total_stars": 22784,
+      "forks": 2180,
+      "lang": "Python",
+      "tags": [
+        "AI Agent"
+      ],
+      "cn": "AI Agent 框架/工具，支持自主任务规划和执行"
+    },
+    {
+      "name": "XiaomingX/ai-money-maker-handbook",
+      "desc": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version ",
+      "stars_today": 1312,
+      "total_stars": 11945,
+      "forks": 1102,
+      "lang": "CSS",
+      "tags": [],
+      "cn": "检索增强生成(RAG)工具，提升LLM知识准确性"
+    },
+    {
+      "name": "hindsightai/hindsight",
+      "desc": "Hindsight: Agent Memory That Learns",
+      "stars_today": 1288,
+      "total_stars": 70507,
+      "forks": 8638,
+      "lang": "Python",
+      "tags": [
+        "AI Agent"
+      ],
+      "cn": "AI Agent 框架/工具，支持自主任务规划和执行"
+    },
+    {
+      "name": "zed-industries/gpui",
+      "desc": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "stars_today": 1078,
+      "total_stars": 5202,
+      "forks": 223,
+      "lang": "Rust",
+      "tags": [],
+      "cn": "开发框架，提供标准化的项目结构和工具链"
+    },
+    {
+      "name": "koala73/worldmonitor",
+      "desc": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "stars_today": 673,
+      "total_stars": 92758,
+      "forks": 14551,
+      "lang": "TypeScript",
+      "tags": [
+        "AI Agent",
+        "投资交易"
+      ],
+      "cn": "GitHub 热门项目，详见英文简介"
+    },
+    {
+      "name": "DietrichGebert/ponytail",
+      "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "stars_today": 645,
+      "total_stars": 209046,
+      "forks": 12174,
+      "lang": "JavaScript",
+      "tags": [
+        "AI Agent"
+      ],
+      "cn": "AI Agent 框架/工具，支持自主任务规划和执行"
+    },
+    {
+      "name": "xtool-org/xtool",
+      "desc": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
+      "stars_today": 531,
+      "total_stars": 17280,
+      "forks": 1153,
+      "lang": "Swift",
+      "tags": [
+        "AI部署"
+      ],
+      "cn": "模型部署工具，简化AI模型的生产环境上线流程"
+    },
+    {
+      "name": "mksglu/context-mode",
+      "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemin",
+      "stars_today": 469,
+      "total_stars": 36350,
+      "forks": 2470,
+      "lang": "JavaScript",
+      "tags": [
+        "AI Agent",
+        "Vibe Coding"
+      ],
+      "cn": "AI Agent 框架/工具，支持自主任务规划和执行；AI编程助手，支持代码生成、补全和智能重构"
+    },
+    {
+      "name": "cloudflare/security-audit-skill",
+      "desc": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "stars_today": 453,
+      "total_stars": 84723,
+      "forks": 5829,
+      "lang": "JavaScript",
+      "tags": [
+        "AI Agent"
+      ],
+      "cn": "AI Agent 框架/工具，支持自主任务规划和执行"
+    },
+    {
+      "name": "MiniMax-AI/minimax-code",
+      "desc": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+      "stars_today": 413,
+      "total_stars": 3253,
+      "forks": 466,
+      "lang": "TypeScript",
+      "tags": [],
+      "cn": "GitHub 热门项目，详见英文简介"
+    },
+    {
+      "name": "forcedotcom/sf-skills",
+      "desc": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+      "stars_today": 213,
+      "total_stars": 1456,
+      "forks": 513,
+      "lang": "Python",
+      "tags": [
+        "AI Agent"
+      ],
+      "cn": "AI Agent 框架/工具，支持自主任务规划和执行"
+    },
+    {
+      "name": "KKKKhazix/khazix-skills",
+      "desc": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex &amp; 40+ agents",
+      "stars_today": 175,
+      "total_stars": 23381,
+      "forks": 2459,
+      "lang": "Python",
+      "tags": [
+        "AI Agent"
+      ],
+      "cn": "AI Agent 框架/工具，支持自主任务规划和执行；检索增强生成(RAG)工具，提升LLM知识准确性"
+    },
+    {
+      "name": "weave-os/router",
+      "desc": "Model router for agentic systems. Routes every prompt to the right model in &lt;50ms. Cut costs 40-70% with just an endpoint change.",
+      "stars_today": 65,
+      "total_stars": 5907,
+      "forks": 301,
+      "lang": "Go",
+      "tags": [
+        "AI Agent"
+      ],
+      "cn": "AI Agent 框架/工具，支持自主任务规划和执行"
+    },
+    {
+      "name": "MervinPraison/PraisonAI",
+      "desc": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+      "stars_today": 24,
+      "total_stars": 9980,
+      "forks": 1725,
+      "lang": "Python",
+      "tags": [
+        "AI Agent"
+      ],
+      "cn": "AI Agent 框架/工具，支持自主任务规划和执行；开发框架，提供标准化的项目结构和工具链"
+    },
+    {
+      "name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "desc": "No description",
+      "stars_today": 12,
+      "total_stars": 2056,
+      "forks": 587,
+      "lang": "Lua",
+      "tags": [],
+      "cn": "暂无简介"
+    }
+  ],
+  "new": [
+    {
+      "name": "KKKKhazix/khazix-skills",
+      "desc": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex &amp; 40+ agents",
+      "stars_today": 175,
+      "total_stars": 23381,
+      "forks": 2459,
+      "lang": "Python",
+      "tags": [
+        "AI Agent"
+      ],
+      "cn": "AI Agent 框架/工具，支持自主任务规划和执行；检索增强生成(RAG)工具，提升LLM知识准确性"
+    },
+    {
+      "name": "weave-os/router",
+      "desc": "Model router for agentic systems. Routes every prompt to the right model in &lt;50ms. Cut costs 40-70% with just an endpoint change.",
+      "stars_today": 65,
+      "total_stars": 5907,
+      "forks": 301,
+      "lang": "Go",
+      "tags": [
+        "AI Agent"
+      ],
+      "cn": "AI Agent 框架/工具，支持自主任务规划和执行"
+    },
+    {
+      "name": "MervinPraison/PraisonAI",
+      "desc": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+      "stars_today": 24,
+      "total_stars": 9980,
+      "forks": 1725,
+      "lang": "Python",
+      "tags": [
+        "AI Agent"
+      ],
+      "cn": "AI Agent 框架/工具，支持自主任务规划和执行；开发框架，提供标准化的项目结构和工具链"
+    },
+    {
+      "name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "desc": "No description",
+      "stars_today": 12,
+      "total_stars": 2056,
+      "forks": 587,
+      "lang": "Lua",
+      "tags": [],
+      "cn": "暂无简介"
+    }
+  ]
+}
