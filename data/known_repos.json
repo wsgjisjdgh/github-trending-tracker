@@ -4272,5 +4272,15 @@
   "PathOfBuildingCommunity/PathOfBuilding-PoE2": {
     "first_seen": "2026-12-11T15:58:54.727332",
     "tags": []
+  },
+  "twobirdsfly/Hentai-Park": {
+    "first_seen": "2026-12-12T15:14:56.381324",
+    "tags": []
+  },
+  "BaaRai/ARTEX": {
+    "first_seen": "2026-12-12T15:14:56.381335",
+    "tags": [
+      "AI Agent"
+    ]
   }
 }
