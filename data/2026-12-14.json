@@ -1,0 +1,172 @@
+{
+  "all": [
+    {
+      "name": "twobirdsfly/Hentai-Park",
+      "desc": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, sub",
+      "stars_today": 3388,
+      "total_stars": 14462,
+      "forks": 1852,
+      "lang": "TypeScript",
+      "tags": [],
+      "cn": "命令行工具，提升终端工作效率"
+    },
+    {
+      "name": "heygen-com/hyperframes",
+      "desc": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "stars_today": 2731,
+      "total_stars": 103125,
+      "forks": 9786,
+      "lang": "TypeScript",
+      "tags": [],
+      "cn": "GitHub 热门项目，详见英文简介"
+    },
+    {
+      "name": "mksglu/context-mode",
+      "desc": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemin",
+      "stars_today": 1524,
+      "total_stars": 40012,
+      "forks": 2832,
+      "lang": "JavaScript",
+      "tags": [
+        "AI Agent",
+        "Vibe Coding"
+      ],
+      "cn": "AI Agent 框架/工具，支持自主任务规划和执行；AI编程助手，支持代码生成、补全和智能重构"
+    },
+    {
+      "name": "abhinavxd/libredesk",
+      "desc": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+      "stars_today": 773,
+      "total_stars": 4717,
+      "forks": 624,
+      "lang": "Go",
+      "tags": [],
+      "cn": "GitHub 热门项目，详见英文简介"
+    },
+    {
+      "name": "NousResearch/hermes-agent",
+      "desc": "The agent that grows with you",
+      "stars_today": 676,
+      "total_stars": 272067,
+      "forks": 62555,
+      "lang": "Python",
+      "tags": [
+        "AI Agent",
+        "AI for Science"
+      ],
+      "cn": "AI Agent 框架/工具，支持自主任务规划和执行；AI研究工具，辅助学术文献检索和知识发现"
+    },
+    {
+      "name": "KeygraphHQ/shannon",
+      "desc": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "stars_today": 672,
+      "total_stars": 53857,
+      "forks": 6557,
+      "lang": "TypeScript",
+      "tags": [],
+      "cn": "向量数据库/嵌入检索工具"
+    },
+    {
+      "name": "AlexsJones/llmfit",
+      "desc": "Hundreds of models &amp; providers. One command to find what runs on your hardware.",
+      "stars_today": 553,
+      "total_stars": 40597,
+      "forks": 2857,
+      "lang": "Rust",
+      "tags": [],
+      "cn": "大语言模型相关工具或资源"
+    },
+    {
+      "name": "Alishahryar1/free-claude-code",
+      "desc": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser ",
+      "stars_today": 500,
+      "total_stars": 79733,
+      "forks": 12383,
+      "lang": "Python",
+      "tags": [],
+      "cn": "浏览器相关项目"
+    },
+    {
+      "name": "Genymobile/scrcpy",
+      "desc": "Display and control your Android device",
+      "stars_today": 165,
+      "total_stars": 157573,
+      "forks": 14443,
+      "lang": "C",
+      "tags": [],
+      "cn": "GitHub 热门项目，详见英文简介"
+    },
+    {
+      "name": "horizon-rust/horizon",
+      "desc": "Minecraft 26.3 rewritten in Rust.",
+      "stars_today": 131,
+      "total_stars": 12443,
+      "forks": 2439,
+      "lang": "Rust",
+      "tags": [],
+      "cn": "GitHub 热门项目，详见英文简介"
+    },
+    {
+      "name": "openai/skills",
+      "desc": "Skills Catalog for Codex",
+      "stars_today": 99,
+      "total_stars": 29703,
+      "forks": 2155,
+      "lang": "Python",
+      "tags": [],
+      "cn": "GitHub 热门项目，详见英文简介"
+    },
+    {
+      "name": "openai/openai-cookbook",
+      "desc": "Examples and guides for using the OpenAI API",
+      "stars_today": 70,
+      "total_stars": 77981,
+      "forks": 13177,
+      "lang": "Jupyter Notebook",
+      "tags": [],
+      "cn": "GitHub 热门项目，详见英文简介"
+    },
+    {
+      "name": "qbittorrent/qBittorrent",
+      "desc": "qBittorrent BitTorrent client",
+      "stars_today": 40,
+      "total_stars": 42512,
+      "forks": 5105,
+      "lang": "C++",
+      "tags": [],
+      "cn": "命令行工具，提升终端工作效率"
+    }
+  ],
+  "new": [
+    {
+      "name": "horizon-rust/horizon",
+      "desc": "Minecraft 26.3 rewritten in Rust.",
+      "stars_today": 131,
+      "total_stars": 12443,
+      "forks": 2439,
+      "lang": "Rust",
+      "tags": [],
+      "cn": "GitHub 热门项目，详见英文简介"
+    },
+    {
+      "name": "openai/openai-cookbook",
+      "desc": "Examples and guides for using the OpenAI API",
+      "stars_today": 70,
+      "total_stars": 77981,
+      "forks": 13177,
+      "lang": "Jupyter Notebook",
+      "tags": [],
+      "cn": "GitHub 热门项目，详见英文简介"
+    },
+    {
+      "name": "qbittorrent/qBittorrent",
+      "desc": "qBittorrent BitTorrent client",
+      "stars_today": 40,
+      "total_stars": 42512,
+      "forks": 5105,
+      "lang": "C++",
+      "tags": [],
+      "cn": "命令行工具，提升终端工作效率"
+    }
+  ]
+}

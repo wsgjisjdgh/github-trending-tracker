@@ -4290,5 +4290,17 @@
   "antoniaci/blackbird": {
     "first_seen": "2026-12-13T14:01:35.194202",
     "tags": []
+  },
+  "horizon-rust/horizon": {
+    "first_seen": "2026-12-14T15:07:35.836712",
+    "tags": []
+  },
+  "openai/openai-cookbook": {
+    "first_seen": "2026-12-14T15:07:35.836722",
+    "tags": []
+  },
+  "qbittorrent/qBittorrent": {
+    "first_seen": "2026-12-14T15:07:35.836724",
+    "tags": []
   }
 }
