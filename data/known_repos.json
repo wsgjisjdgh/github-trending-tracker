@@ -4306,5 +4306,22 @@
   "danieldaeschle/rusty-teams": {
     "first_seen": "2026-12-15T19:56:53.234145",
     "tags": []
+  },
+  "Zaneris/passenger": {
+    "first_seen": "2026-12-16T11:59:50.331474",
+    "tags": [
+      "AI Agent",
+      "Vibe Coding"
+    ]
+  },
+  "gofiber/fiber": {
+    "first_seen": "2026-12-16T11:59:50.331486",
+    "tags": []
+  },
+  "vllm-project/vllm-ascend": {
+    "first_seen": "2026-12-16T11:59:50.331488",
+    "tags": [
+      "AI部署"
+    ]
   }
 }

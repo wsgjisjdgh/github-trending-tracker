@@ -1,0 +1,177 @@
+{
+  "all": [
+    {
+      "name": "BitterSecurity/Decepticon",
+      "desc": "Autonomous Hacking Agent for Red Team",
+      "stars_today": 2615,
+      "total_stars": 17166,
+      "forks": 3045,
+      "lang": "Python",
+      "tags": [
+        "AI Agent"
+      ],
+      "cn": "AI Agent 框架/工具，支持自主任务规划和执行"
+    },
+    {
+      "name": "heygen-com/hyperframes",
+      "desc": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "stars_today": 2126,
+      "total_stars": 107798,
+      "forks": 10152,
+      "lang": "TypeScript",
+      "tags": [],
+      "cn": "GitHub 热门项目，详见英文简介"
+    },
+    {
+      "name": "mattpocock/skills",
+      "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+      "stars_today": 1313,
+      "total_stars": 348978,
+      "forks": 29642,
+      "lang": "Shell",
+      "tags": [
+        "AI Agent"
+      ],
+      "cn": "AI Agent 框架/工具，支持自主任务规划和执行"
+    },
+    {
+      "name": "horizon-rust/horizon",
+      "desc": "Minecraft 26.3 rewritten in Rust.",
+      "stars_today": 1040,
+      "total_stars": 14470,
+      "forks": 2583,
+      "lang": "Rust",
+      "tags": [],
+      "cn": "GitHub 热门项目，详见英文简介"
+    },
+    {
+      "name": "danieldaeschle/rusty-teams",
+      "desc": "A fast, native Microsoft Teams chat client.",
+      "stars_today": 830,
+      "total_stars": 2234,
+      "forks": 262,
+      "lang": "Rust",
+      "tags": [],
+      "cn": "命令行工具，提升终端工作效率"
+    },
+    {
+      "name": "openai/plugins",
+      "desc": "OpenAI Plugins",
+      "stars_today": 621,
+      "total_stars": 9492,
+      "forks": 1220,
+      "lang": "JavaScript",
+      "tags": [],
+      "cn": "GitHub 热门项目，详见英文简介"
+    },
+    {
+      "name": "Zaneris/passenger",
+      "desc": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia a",
+      "stars_today": 521,
+      "total_stars": 1663,
+      "forks": 120,
+      "lang": "C#",
+      "tags": [
+        "AI Agent",
+        "Vibe Coding"
+      ],
+      "cn": "AI Agent 框架/工具，支持自主任务规划和执行；AI编程助手，支持代码生成、补全和智能重构"
+    },
+    {
+      "name": "jamwithai/production-agentic-rag-course",
+      "desc": "No description",
+      "stars_today": 170,
+      "total_stars": 10687,
+      "forks": 2333,
+      "lang": "Python",
+      "tags": [
+        "AI Agent"
+      ],
+      "cn": "AI Agent 框架/工具，支持自主任务规划和执行；检索增强生成(RAG)工具，提升LLM知识准确性"
+    },
+    {
+      "name": "shanraisshan/claude-code-best-practice",
+      "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "stars_today": 160,
+      "total_stars": 70677,
+      "forks": 6989,
+      "lang": "HTML",
+      "tags": [
+        "AI Agent",
+        "Vibe Coding"
+      ],
+      "cn": "AI Agent 框架/工具，支持自主任务规划和执行"
+    },
+    {
+      "name": "aquasecurity/trivy",
+      "desc": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "stars_today": 48,
+      "total_stars": 40302,
+      "forks": 1050,
+      "lang": "Go",
+      "tags": [
+        "AI Infra"
+      ],
+      "cn": "GitHub 热门项目，详见英文简介"
+    },
+    {
+      "name": "gofiber/fiber",
+      "desc": "⚡️ Express inspired web framework written in Go",
+      "stars_today": 27,
+      "total_stars": 40464,
+      "forks": 2290,
+      "lang": "Go",
+      "tags": [],
+      "cn": "开发框架，提供标准化的项目结构和工具链"
+    },
+    {
+      "name": "vllm-project/vllm-ascend",
+      "desc": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+      "stars_today": 6,
+      "total_stars": 3294,
+      "forks": 3046,
+      "lang": "Python",
+      "tags": [
+        "AI部署"
+      ],
+      "cn": "大语言模型相关工具或资源"
+    }
+  ],
+  "new": [
+    {
+      "name": "Zaneris/passenger",
+      "desc": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia a",
+      "stars_today": 521,
+      "total_stars": 1663,
+      "forks": 120,
+      "lang": "C#",
+      "tags": [
+        "AI Agent",
+        "Vibe Coding"
+      ],
+      "cn": "AI Agent 框架/工具，支持自主任务规划和执行；AI编程助手，支持代码生成、补全和智能重构"
+    },
+    {
+      "name": "gofiber/fiber",
+      "desc": "⚡️ Express inspired web framework written in Go",
+      "stars_today": 27,
+      "total_stars": 40464,
+      "forks": 2290,
+      "lang": "Go",
+      "tags": [],
+      "cn": "开发框架，提供标准化的项目结构和工具链"
+    },
+    {
+      "name": "vllm-project/vllm-ascend",
+      "desc": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+      "stars_today": 6,
+      "total_stars": 3294,
+      "forks": 3046,
+      "lang": "Python",
+      "tags": [
+        "AI部署"
+      ],
+      "cn": "大语言模型相关工具或资源"
+    }
+  ]
+}
