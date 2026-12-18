@@ -4323,5 +4323,11 @@
     "tags": [
       "AI部署"
     ]
+  },
+  "google-gemini/gemini-skills": {
+    "first_seen": "2026-12-18T06:05:42.854477",
+    "tags": [
+      "AI Agent"
+    ]
   }
 }
