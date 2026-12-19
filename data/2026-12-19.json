@@ -1,0 +1,201 @@
+{
+  "all": [
+    {
+      "name": "mattpocock/skills",
+      "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+      "stars_today": 1243,
+      "total_stars": 352253,
+      "forks": 29869,
+      "lang": "Shell",
+      "tags": [
+        "AI Agent"
+      ],
+      "cn": "AI Agent 框架/工具，支持自主任务规划和执行"
+    },
+    {
+      "name": "shanraisshan/claude-code-best-practice",
+      "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "stars_today": 1184,
+      "total_stars": 73733,
+      "forks": 7154,
+      "lang": "HTML",
+      "tags": [
+        "AI Agent",
+        "Vibe Coding"
+      ],
+      "cn": "AI Agent 框架/工具，支持自主任务规划和执行"
+    },
+    {
+      "name": "openai/plugins",
+      "desc": "OpenAI Plugins",
+      "stars_today": 1136,
+      "total_stars": 12083,
+      "forks": 1417,
+      "lang": "JavaScript",
+      "tags": [],
+      "cn": "GitHub 热门项目，详见英文简介"
+    },
+    {
+      "name": "commaai/openpilot",
+      "desc": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "stars_today": 719,
+      "total_stars": 65899,
+      "forks": 11623,
+      "lang": "Python",
+      "tags": [],
+      "cn": "GitHub 热门项目，详见英文简介"
+    },
+    {
+      "name": "google-gemini/gemini-skills",
+      "desc": "Skills for the Gemini API, SDK and model/agent interactions",
+      "stars_today": 718,
+      "total_stars": 6667,
+      "forks": 683,
+      "lang": "Python",
+      "tags": [
+        "AI Agent"
+      ],
+      "cn": "AI Agent 框架/工具，支持自主任务规划和执行"
+    },
+    {
+      "name": "obra/superpowers",
+      "desc": "An agentic skills framework &amp; software development methodology that works.",
+      "stars_today": 712,
+      "total_stars": 340529,
+      "forks": 30310,
+      "lang": "Shell",
+      "tags": [
+        "AI Agent"
+      ],
+      "cn": "AI Agent 框架/工具，支持自主任务规划和执行；开发框架，提供标准化的项目结构和工具链"
+    },
+    {
+      "name": "Leonxlnx/cinetic",
+      "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "stars_today": 677,
+      "total_stars": 4255,
+      "forks": 287,
+      "lang": "TypeScript",
+      "tags": [
+        "AI Agent",
+        "Vibe Coding"
+      ],
+      "cn": "AI Agent 框架/工具，支持自主任务规划和执行；AI编程助手，支持代码生成、补全和智能重构"
+    },
+    {
+      "name": "aquasecurity/trivy",
+      "desc": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "stars_today": 323,
+      "total_stars": 41147,
+      "forks": 1093,
+      "lang": "Go",
+      "tags": [
+        "AI Infra"
+      ],
+      "cn": "GitHub 热门项目，详见英文简介"
+    },
+    {
+      "name": "unitycatalog/unitycatalog",
+      "desc": "Open, Multi-modal Catalog for Data &amp; AI",
+      "stars_today": 68,
+      "total_stars": 4097,
+      "forks": 761,
+      "lang": "Java",
+      "tags": [],
+      "cn": "GitHub 热门项目，详见英文简介"
+    },
+    {
+      "name": "NVIDIA/physicsnemo",
+      "desc": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+      "stars_today": 38,
+      "total_stars": 3870,
+      "forks": 894,
+      "lang": "Python",
+      "tags": [
+        "AI部署",
+        "AI for Science"
+      ],
+      "cn": "模型部署工具，简化AI模型的生产环境上线流程；AI研究工具，辅助学术文献检索和知识发现"
+    },
+    {
+      "name": "php/php-src",
+      "desc": "The PHP Interpreter",
+      "stars_today": 24,
+      "total_stars": 42005,
+      "forks": 8566,
+      "lang": "C",
+      "tags": [],
+      "cn": "GitHub 热门项目，详见英文简介"
+    },
+    {
+      "name": "fastrepl/anarlog",
+      "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.",
+      "stars_today": 24,
+      "total_stars": 10673,
+      "forks": 889,
+      "lang": "Rust",
+      "tags": [],
+      "cn": "GitHub 热门项目，详见英文简介"
+    },
+    {
+      "name": "vllm-project/vllm-ascend",
+      "desc": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+      "stars_today": 22,
+      "total_stars": 3528,
+      "forks": 3081,
+      "lang": "Python",
+      "tags": [
+        "AI部署"
+      ],
+      "cn": "大语言模型相关工具或资源"
+    }
+  ],
+  "new": [
+    {
+      "name": "Leonxlnx/cinetic",
+      "desc": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "stars_today": 677,
+      "total_stars": 4255,
+      "forks": 287,
+      "lang": "TypeScript",
+      "tags": [
+        "AI Agent",
+        "Vibe Coding"
+      ],
+      "cn": "AI Agent 框架/工具，支持自主任务规划和执行；AI编程助手，支持代码生成、补全和智能重构"
+    },
+    {
+      "name": "unitycatalog/unitycatalog",
+      "desc": "Open, Multi-modal Catalog for Data &amp; AI",
+      "stars_today": 68,
+      "total_stars": 4097,
+      "forks": 761,
+      "lang": "Java",
+      "tags": [],
+      "cn": "GitHub 热门项目，详见英文简介"
+    },
+    {
+      "name": "NVIDIA/physicsnemo",
+      "desc": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+      "stars_today": 38,
+      "total_stars": 3870,
+      "forks": 894,
+      "lang": "Python",
+      "tags": [
+        "AI部署",
+        "AI for Science"
+      ],
+      "cn": "模型部署工具，简化AI模型的生产环境上线流程；AI研究工具，辅助学术文献检索和知识发现"
+    },
+    {
+      "name": "fastrepl/anarlog",
+      "desc": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.",
+      "stars_today": 24,
+      "total_stars": 10673,
+      "forks": 889,
+      "lang": "Rust",
+      "tags": [],
+      "cn": "GitHub 热门项目，详见英文简介"
+    }
+  ]
+}

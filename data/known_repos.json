@@ -4329,5 +4329,27 @@
     "tags": [
       "AI Agent"
     ]
+  },
+  "Leonxlnx/cinetic": {
+    "first_seen": "2026-12-19T05:51:53.563639",
+    "tags": [
+      "AI Agent",
+      "Vibe Coding"
+    ]
+  },
+  "unitycatalog/unitycatalog": {
+    "first_seen": "2026-12-19T05:51:53.563649",
+    "tags": []
+  },
+  "NVIDIA/physicsnemo": {
+    "first_seen": "2026-12-19T05:51:53.563650",
+    "tags": [
+      "AI部署",
+      "AI for Science"
+    ]
+  },
+  "fastrepl/anarlog": {
+    "first_seen": "2026-12-19T05:51:53.563652",
+    "tags": []
   }
 }
